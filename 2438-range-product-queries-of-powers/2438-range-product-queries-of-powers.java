@@ -7,8 +7,8 @@ class Solution {
             if((n&1)==1){
                 powers.add(t);
             }
-            n=n>>1;
-            t=t<<1;
+            n/=2;
+            t*=2;
         }
         //System.out.println(powers);
         int[] answers = new int[queries.length];
