@@ -17,7 +17,7 @@ class Solution {
             int right = queries[i][1];
             long ans = 1;
             for(int j=left;j<=right;j++){
-                ans=((ans%mod)*(powers.get(j)%mod))%mod;
+                ans=(ans*powers.get(j))%mod;
             }
             answers[i]=(int)ans;
         }
