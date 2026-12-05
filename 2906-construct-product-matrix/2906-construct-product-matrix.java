@@ -18,11 +18,6 @@ class Solution {
         for(int i=temp.length-2;i>=0;i--){
             suf[i]=(suf[i+1]*temp[i])%mod;
         }
-        /*for(int i=0;i<temp.length;i++){
-            System.out.print(pre[i]+" ");
-            System.out.print(temp[i]+" ");
-            System.out.println(suf[i]+" ");
-        }*/
         int[] res = new int[temp.length];
         res[0] = (int)suf[1];
         for(int i=1;i<temp.length-1;i++){
