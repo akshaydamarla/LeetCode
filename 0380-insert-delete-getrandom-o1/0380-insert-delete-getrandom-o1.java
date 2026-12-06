@@ -1,7 +1,7 @@
 class RandomizedSet {
-    HashSet<Integer> set ;
+    List<Integer> set ;
     public RandomizedSet() {
-        set = new HashSet<>();
+        set = new ArrayList<>();
     }
     
     public boolean insert(int val) {
@@ -16,16 +16,15 @@ class RandomizedSet {
         if(!set.contains(val)){
             return false;
         }
-        set.remove(val);
+        set.remove(set.indexOf(val));
         return true;
         
     }
     
     public int getRandom() {
-        List<Integer> l = new ArrayList<>(set);
         Random random = new Random();
-        int randomIndex = random.nextInt(l.size());
-        return l.get(randomIndex);
+        int randomIndex = random.nextInt(set.size());
+        return set.get(randomIndex);
     }
 }
 
