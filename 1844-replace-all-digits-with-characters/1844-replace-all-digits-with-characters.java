@@ -1,16 +1,16 @@
 class Solution {
     public String replaceDigits(String s) {
-        String res="";
+        StringBuilder res= new StringBuilder("");
         for(int i=0;i<s.length();i++){
             if(Character.isLetter(s.charAt(i))){
-                res+=s.charAt(i);
+                res.append(s.charAt(i));
             }else{
                 char c = s.charAt(i-1);
                 c+=s.charAt(i)-'0';
-                res+=c;
+                res.append(c);
             }
         }
-        return res;
+        return res.toString();
         
     }
 }
