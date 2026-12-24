@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akshaydamarla/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/akshaydamarla/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akshaydamarla/LeetCode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/akshaydamarla/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/akshaydamarla/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/akshaydamarla/LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/akshaydamarla/LeetCode/tree/master/0371-sum-of-two-integers) |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/akshaydamarla/LeetCode/tree/master/0319-bulb-switcher) |
 | [3227-vowels-game-in-a-string](https://github.com/akshaydamarla/LeetCode/tree/master/3227-vowels-game-in-a-string) |
 ## Primality Test
 |  |
