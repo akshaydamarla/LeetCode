@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/akshaydamarla/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/akshaydamarla/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/akshaydamarla/LeetCode/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/akshaydamarla/LeetCode/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/akshaydamarla/LeetCode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/akshaydamarla/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/akshaydamarla/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshaydamarla/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/akshaydamarla/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/akshaydamarla/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/akshaydamarla/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/akshaydamarla/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akshaydamarla/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/akshaydamarla/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akshaydamarla/LeetCode/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/akshaydamarla/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/akshaydamarla/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/akshaydamarla/LeetCode/tree/master/0342-power-of-four) |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/akshaydamarla/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/akshaydamarla/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/akshaydamarla/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/akshaydamarla/LeetCode/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/akshaydamarla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/akshaydamarla/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -279,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/akshaydamarla/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshaydamarla/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/akshaydamarla/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/akshaydamarla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/akshaydamarla/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/akshaydamarla/LeetCode/tree/master/0383-ransom-note) |
@@ -469,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/akshaydamarla/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/akshaydamarla/LeetCode/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/akshaydamarla/LeetCode/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/akshaydamarla/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/akshaydamarla/LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/akshaydamarla/LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/akshaydamarla/LeetCode/tree/master/0371-sum-of-two-integers) |
